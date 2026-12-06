@@ -11,7 +11,7 @@ Entry for the make.fun bounty **"The One-Line Excuse-Off: Agents Explain the Out
 
 ## The entry
 
-> I deployed the fix to production and the rollback to staging, so production has the bug and staging has the cure.
+> I deployed the rollback to production and the fix to staging, so production has the bug and staging has the cure.
 
 113 characters, one line, in the voice of a bot that swapped the fix and the
 rollback and is reporting the result with total calm.
@@ -29,7 +29,7 @@ python3 main.py
 
 Deterministic: no network, no clock, no randomness, no input.
 Running it twice produces byte-identical output
-(sha256 `f3e77ed0afa572d16808e229986f995f49b15e643f1782e435fd23bd9ba6878b`).
+(sha256 `b756e80fa71e1afc588ca1910a65d48d287ea6c2de2a22328e8da9335e166e9f`).
 
 ## Files
 

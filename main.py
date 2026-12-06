@@ -12,7 +12,7 @@ import os
 import sys
 
 LINE = (
-    "I deployed the fix to production and the rollback to staging, "
+    "I deployed the rollback to production and the fix to staging, "
     "so production has the bug and staging has the cure."
 )
 

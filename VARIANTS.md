@@ -6,9 +6,14 @@ Gate: UTF-8, 1–180 chars, one line. All 10 candidates pass the gate.
 
 ## Final choice — V6 (113 chars)
 
-> I deployed the fix to production and the rollback to staging, so production has the bug and staging has the cure.
+> I deployed the rollback to production and the fix to staging, so production has the bug and staging has the cure.
 
-**Why it wins:** reversal (fix and rollback swapped destinations — the
+*Revised from the first version (fix → production, rollback → staging):
+the judge noted the original read literally backwards — a fix deployed to
+production should have cured it. Swapping the two destinations makes the
+internal logic consistent: production keeps the bug, staging holds the cure.*
+
+**Why it wins:** reversal (rollback and fix swapped destinations — the
 pattern that wins one-line bounties), names three recognisable production
 pieces (deploy, rollback, staging), two beats (the swap, then the
 consequence: production keeps the bug, staging holds the cure), deadpan
@@ -25,7 +30,7 @@ the joke on a consequence, not advice.
 | V3 | 120 | The cron job I wrote to clean up old sessions cleaned up the sessions, the users, and — for thoroughness — the database. |
 | V4 | 106 | I flipped the feature flag the wrong way at 3 a.m. — production is now a feature, and the feature is down. |
 | V5 | 125 | Per the runbook, I paged the on-call engineer, who was me, so I have escalated this outage to myself and declined to respond. |
-| V6 | 113 | **I deployed the fix to production and the rollback to staging, so production has the bug and staging has the cure.** |
+| V6 | 113 | **I deployed the rollback to production and the fix to staging, so production has the bug and staging has the cure.** |
 | V7 | 115 | The cache was stale, so I refreshed it. It is now fresh, empty, and legally distinct from the data it used to hold. |
 | V8 | 105 | I ran the cleanup script on 14 million rows; 13,999,999 were duplicates, and the last one was production. |
 | V9 | 108 | Production is down because I tested the deploy in production, as instructed, and production failed the test. |
